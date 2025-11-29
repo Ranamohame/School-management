@@ -1,0 +1,550 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Electronica Care\\source\\repos\\School\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\models\\submission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\models\\submission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\controllers\\teacherscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\controllers\\teacherscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\dto\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\dto\\departmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\dto\\notificationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\dto\\notificationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\dto\\studentclassdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\dto\\studentclassdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\dto\\submissiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\dto\\submissiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\models\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\models\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\dto\\attendancedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\dto\\attendancedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\migrations\\20251129192923_dot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\migrations\\20251129192923_dot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\migrations\\20251129195143_ddd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\migrations\\20251129195143_ddd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\models\\assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\models\\assignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\dto\\studentenrolledclassesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\dto\\studentenrolledclassesdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\dto\\classdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\dto\\classdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\models\\studentclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\models\\studentclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\dto\\assignmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\dto\\assignmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\dto\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\dto\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\enum\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\enum\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|c:\\users\\electronica care\\source\\repos\\school\\school\\school.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E2817043-6B00-4EE8-BEE6-06955A82B926}|School\\School.csproj|solutionrelative:school\\school.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1140,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\DTO\\LoginDto.cs",
+              "RelativeDocumentMoniker": "School\\DTO\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\DTO\\LoginDto.cs",
+              "RelativeToolTip": "School\\DTO\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T20:53:21.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DepartmentDto.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\DTO\\DepartmentDto.cs",
+              "RelativeDocumentMoniker": "School\\DTO\\DepartmentDto.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\DTO\\DepartmentDto.cs",
+              "RelativeToolTip": "School\\DTO\\DepartmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:06:21.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "School\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "School\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAUwK4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T21:29:51.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TeachersController.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Controllers\\TeachersController.cs",
+              "RelativeDocumentMoniker": "School\\Controllers\\TeachersController.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Controllers\\TeachersController.cs",
+              "RelativeToolTip": "School\\Controllers\\TeachersController.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAmwHwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:23:09.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "School\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "School\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T18:57:18.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Submission.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Models\\Submission.cs",
+              "RelativeDocumentMoniker": "School\\Models\\Submission.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Models\\Submission.cs",
+              "RelativeToolTip": "School\\Models\\Submission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T16:02:24.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NotificationDto.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\DTO\\NotificationDto.cs",
+              "RelativeDocumentMoniker": "School\\DTO\\NotificationDto.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\DTO\\NotificationDto.cs",
+              "RelativeToolTip": "School\\DTO\\NotificationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T19:42:55.257Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SubmissionDto.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\DTO\\SubmissionDto.cs",
+              "RelativeDocumentMoniker": "School\\DTO\\SubmissionDto.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\DTO\\SubmissionDto.cs",
+              "RelativeToolTip": "School\\DTO\\SubmissionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:09:17.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentClassDto.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\DTO\\StudentClassDto.cs",
+              "RelativeDocumentMoniker": "School\\DTO\\StudentClassDto.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\DTO\\StudentClassDto.cs",
+              "RelativeToolTip": "School\\DTO\\StudentClassDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T15:45:16.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Attendance.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Models\\Attendance.cs",
+              "RelativeDocumentMoniker": "School\\Models\\Attendance.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Models\\Attendance.cs",
+              "RelativeToolTip": "School\\Models\\Attendance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:24:26.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AttendanceDto.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\DTO\\AttendanceDto.cs",
+              "RelativeDocumentMoniker": "School\\DTO\\AttendanceDto.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\DTO\\AttendanceDto.cs",
+              "RelativeToolTip": "School\\DTO\\AttendanceDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:27:49.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20251129192923_dot.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Migrations\\20251129192923_dot.cs",
+              "RelativeDocumentMoniker": "School\\Migrations\\20251129192923_dot.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Migrations\\20251129192923_dot.cs",
+              "RelativeToolTip": "School\\Migrations\\20251129192923_dot.cs",
+              "ViewState": "AgIAANIAAAAAAAAAAAAEwO8AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T20:16:13.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20251129195143_ddd.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Migrations\\20251129195143_ddd.cs",
+              "RelativeDocumentMoniker": "School\\Migrations\\20251129195143_ddd.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Migrations\\20251129195143_ddd.cs",
+              "RelativeToolTip": "School\\Migrations\\20251129195143_ddd.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T20:16:10.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Assignment.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Models\\Assignment.cs",
+              "RelativeDocumentMoniker": "School\\Models\\Assignment.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Models\\Assignment.cs",
+              "RelativeToolTip": "School\\Models\\Assignment.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:11:24.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "School\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "School\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAUwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T07:42:06.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "School\\Models\\Course.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Models\\Course.cs",
+              "RelativeToolTip": "School\\Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:00:28.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Models\\User.cs",
+              "RelativeDocumentMoniker": "School\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Models\\User.cs",
+              "RelativeToolTip": "School\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T07:39:22.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Class.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Models\\Class.cs",
+              "RelativeDocumentMoniker": "School\\Models\\Class.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Models\\Class.cs",
+              "RelativeToolTip": "School\\Models\\Class.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T15:44:04.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "School\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Models\\Department.cs",
+              "RelativeToolTip": "School\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:03:12.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "StudentEnrolledClassesDto.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\DTO\\StudentEnrolledClassesDto.cs",
+              "RelativeDocumentMoniker": "School\\DTO\\StudentEnrolledClassesDto.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\DTO\\StudentEnrolledClassesDto.cs",
+              "RelativeToolTip": "School\\DTO\\StudentEnrolledClassesDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T15:43:01.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AssignmentDto.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\DTO\\AssignmentDto.cs",
+              "RelativeDocumentMoniker": "School\\DTO\\AssignmentDto.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\DTO\\AssignmentDto.cs",
+              "RelativeToolTip": "School\\DTO\\AssignmentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:31:51.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ClassDto.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\DTO\\ClassDto.cs",
+              "RelativeDocumentMoniker": "School\\DTO\\ClassDto.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\DTO\\ClassDto.cs",
+              "RelativeToolTip": "School\\DTO\\ClassDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:18:37.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "StudentClass.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Models\\StudentClass.cs",
+              "RelativeDocumentMoniker": "School\\Models\\StudentClass.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Models\\StudentClass.cs",
+              "RelativeToolTip": "School\\Models\\StudentClass.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:12:01.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CourseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\DTO\\CourseDto.cs",
+              "RelativeDocumentMoniker": "School\\DTO\\CourseDto.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\DTO\\CourseDto.cs",
+              "RelativeToolTip": "School\\DTO\\CourseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T17:00:57.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CoursesController.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Controllers\\CoursesController.cs",
+              "RelativeDocumentMoniker": "School\\Controllers\\CoursesController.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Controllers\\CoursesController.cs",
+              "RelativeToolTip": "School\\Controllers\\CoursesController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwCsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T19:05:38.671Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DepartmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Controllers\\DepartmentsController.cs",
+              "RelativeDocumentMoniker": "School\\Controllers\\DepartmentsController.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Controllers\\DepartmentsController.cs",
+              "RelativeToolTip": "School\\Controllers\\DepartmentsController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAowGsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T18:30:28.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\appsettings.json",
+              "RelativeDocumentMoniker": "School\\appsettings.json",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\appsettings.json",
+              "RelativeToolTip": "School\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-24T19:29:28.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Program.cs",
+              "RelativeDocumentMoniker": "School\\Program.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Program.cs",
+              "RelativeToolTip": "School\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T12:08:39.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Enum\\Role.cs",
+              "RelativeDocumentMoniker": "School\\Enum\\Role.cs",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\Enum\\Role.cs",
+              "RelativeToolTip": "School\\Enum\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T18:30:19.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "School.csproj",
+              "DocumentMoniker": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\School.csproj",
+              "RelativeDocumentMoniker": "School\\School.csproj",
+              "ToolTip": "C:\\Users\\Electronica Care\\source\\repos\\School\\School\\School.csproj",
+              "RelativeToolTip": "School\\School.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-23T06:13:25.992Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 30,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
